@@ -84,3 +84,17 @@
 .spec-tip strong {
     color: var(--tm-text);
 }
+
+.hero-grid {
+    min-height: auto;
+}
+
+main > .section:first-child {
+    padding: 56px 0 64px;
+}
+
+@media (max-width: 720px) {
+    main > .section:first-child {
+        padding: 32px 0 40px;
+    }
+}
