@@ -1,0 +1,86 @@
+.tab-lead {
+    max-width: 68ch;
+    margin: 0 0 18px;
+    color: var(--tm-text-secondary);
+}
+
+.spec-label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--tm-text);
+    font-family: var(--tm-font-sans);
+    font-size: 14.5px;
+    font-weight: 600;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.spec-key {
+    align-self: flex-start;
+    padding: 2px 6px;
+    border: 1px solid var(--tm-line-muted);
+    background: var(--tm-surface-alt);
+    color: var(--tm-muted);
+    font-family: var(--tm-font-mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    word-break: break-all;
+}
+
+.spec-value p {
+    margin: 0 0 10px;
+}
+
+.spec-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+}
+
+.spec-tag {
+    padding: 4px 9px;
+    border: 1px solid var(--tm-line-muted);
+    background: var(--tm-surface-alt);
+    color: var(--tm-text-secondary);
+    font-family: var(--tm-font-mono);
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.spec-tag-default {
+    border-color: var(--tm-accent);
+    background: var(--tm-accent-soft);
+    color: var(--tm-text);
+}
+
+.tab-nav {
+    flex-wrap: wrap;
+}
+
+@media (max-width: 720px) {
+    .spec-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .tab-panel {
+        padding: 18px;
+    }
+
+    .tab-button {
+        padding: 12px 14px;
+    }
+}
+
+.spec-tip {
+    color: var(--tm-text-secondary);
+    font-size: 14px;
+}
+
+.spec-tip strong {
+    color: var(--tm-text);
+}

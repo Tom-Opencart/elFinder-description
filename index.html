@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Файловый менеджер на базе elFinder — настройки</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;family=Geist+Mono:wght@100..900&amp;display=swap">
+    <link rel="stylesheet" href="tom-modern.css">
+    <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-bar">
+            <a class="brand" href="#top">
+                <span class="brand-mark"></span>
+                <span class="brand-copy">
+                    <strong>Файловый менеджер</strong>
+                    <small>на базе elFinder · OpenCart 3</small>
+                </span>
+            </a>
+            <nav class="site-nav">
+                <a href="#settings">Настройки</a>
+                <a href="#install">Начало работы</a>
+                <a class="nav-cta" href="#settings">Все параметры</a>
+            </nav>
+        </div>
+    </header>
+    <main id="top">
+        <section class="section">
+            <div class="container hero-grid">
+                <div>
+                    <p class="eyebrow">Версия 1.7.0</p>
+                    <h1>Что можно <span class="title-highlight">настроить</span> и зачем</h1>
+                    <p class="hero-lead">Менеджер заменяет стандартное окно выбора картинок в админке. Ниже — все его настройки: что делает каждая, какое значение стоит сразу и в каком случае его стоит поменять.</p>
+                </div>
+                <div class="hero-panel">
+                    <div class="hero-visual frame">
+                        <div class="visual-topline">
+                            <span class="visual-kicker">настройки</span>
+                            <span>Расширения / Модули</span>
+                        </div>
+                        <div class="visual-metrics">
+                            <article><strong>33</strong><span>параметров</span></article>
+                            <article><strong>4</strong><span>вкладки</span></article>
+                            <article><strong>0</strong><span>правок файлов магазина</span></article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section section-alt" id="settings">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Расширения → Расширения → Модули → Файловый менеджер на базе elFinder</p>
+                    <h2>Параметры <span class="title-highlight">модуля</span></h2>
+                    <p>Откройте нужную вкладку. У каждого параметра написано, что он делает, какое значение стоит по умолчанию и когда его стоит изменить.</p>
+                </div>
+                <div class="tab-shell frame">
+                    <div class="tab-nav" role="tablist">
+                        <button class="tab-button is-active" type="button" data-tab="tab-main" aria-selected="true">Основное</button>
+                        <button class="tab-button" type="button" data-tab="tab-names" aria-selected="false">Имена файлов</button>
+                        <button class="tab-button" type="button" data-tab="tab-watermark" aria-selected="false">Ватермарк</button>
+                        <button class="tab-button" type="button" data-tab="tab-resize" aria-selected="false">Автоуменьшение</button>
+                    </div>
+                    <div class="tab-panel is-active" id="tab-main">
+                        <p class="eyebrow">Как работает менеджер · 9</p>
+                        <p class="tab-lead">Общие параметры: когда менеджер включён, что он показывает и какие удобства добавляет в магазин.</p>
+                        <div class="spec-list">
+                            <div class="spec-row">
+                                <div class="spec-label">Статус</div>
+                                <div class="spec-value">
+                                    <p>Включает этот менеджер файлов. Когда он выключен, везде работает обычный менеджер OpenCart.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Если что-то пошло не так или нужно сверить поведение, выключите менеджер, ничего не удаляя, и всё станет как раньше.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Включить / выключить</span><span class="spec-tag spec-tag-default">По умолчанию: Включено</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Язык интерфейса</div>
+                                <div class="spec-value">
+                                    <p>На каком языке показываются кнопки и подсказки внутри менеджера.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Оставьте «Как в админке»: менеджер сам подстроится под язык того, кто работает в панели.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Выбор из списка</span><span class="spec-tag spec-tag-default">По умолчанию: Как в админке</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Размер превью, px</div>
+                                <div class="spec-value">
+                                    <p>Размер маленьких картинок-образцов в окне менеджера.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Для каталога хватает 100. Если вам часто нужно рассматривать детали фото, поставьте 150–200: превью станут крупнее, но окно будет загружаться чуть дольше.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Число от 60 до 240</span><span class="spec-tag spec-tag-default">По умолчанию: 100</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Корневая папка</div>
+                                <div class="spec-value">
+                                    <p>Какая папка открывается при входе в менеджер. «image/catalog» — только картинки каталога. «image» — вся папка картинок, включая файлы оформления сайта.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Выбирайте «image/catalog»: так нельзя случайно удалить логотип, иконки и другие файлы шаблона. Вариант «image» нужен, только если вы сами меняете эти файлы.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Выбор из списка</span><span class="spec-tag spec-tag-default">По умолчанию: image/catalog</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Сортировка изображений товара</div>
+                                <div class="spec-value">
+                                    <p>В карточке товара дополнительные фото можно перетаскивать мышью, а любое из них одним нажатием поменять местами с главным.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Удобно, когда нужно быстро выбрать лучший снимок главным и расставить остальные по порядку. Выключите, если порядок фото у вас уже настраивает другой модуль.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Включить / выключить</span><span class="spec-tag spec-tag-default">По умолчанию: Включено</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Обновлять ссылки при переносе</div>
+                                <div class="spec-value">
+                                    <p>Если файл или папку переименовали либо перенесли, магазин сам исправит ссылки на них в товарах, категориях, баннерах, описаниях и настройках модулей. Над менеджером на несколько секунд появится сообщение, сколько ссылок обновлено.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Без этого после переименования картинки на сайте пропадают. Оставьте включённым. Работает у тех, кому разрешено изменять файлы.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Включить / выключить</span><span class="spec-tag spec-tag-default">По умолчанию: Включено</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Корзина</div>
+                                <div class="spec-value">
+                                    <p>Удалённые файлы не стираются сразу: они попадают в папку «Корзина» внутри менеджера, откуда их можно вернуть. Удаление из самой корзины окончательное.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Включите, если с файлами работают несколько человек и случайные удаления неизбежны.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Включить / выключить</span><span class="spec-tag spec-tag-default">По умолчанию: Отключено</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Курсор в поле поиска</div>
+                                <div class="spec-value">
+                                    <p>При открытии менеджера курсор сразу стоит в строке «Поиск файлов и папок», можно сразу печатать название.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Полезно, если вы чаще ищете картинку по имени, чем листаете папки.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Включить / выключить</span><span class="spec-tag spec-tag-default">По умолчанию: Отключено</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Кнопка очистки кэша</div>
+                                <div class="spec-value">
+                                    <p>Показывает над менеджером кнопку, которая удаляет уменьшенные копии картинок, созданные магазином. Видна только тем, кому разрешено изменять файлы.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Нажимайте после того, как заменили картинку под тем же именем: на сайте сразу появится новая версия, а не старая.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Включить / выключить</span><span class="spec-tag spec-tag-default">По умолчанию: Включено</span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="tab-names">
+                        <p class="eyebrow">Аккуратные имена · 7</p>
+                        <p class="tab-lead">Менеджер может сам исправлять названия новых файлов и папок: при загрузке, создании, распаковке архива и переименовании. Файлы, которые уже есть, не меняются.</p>
+                        <div class="spec-list">
+                            <div class="spec-row">
+                                <div class="spec-label">Приводить имена файлов в порядок</div>
+                                <div class="spec-value">
+                                    <p>Включает правила этой вкладки для всех новых файлов и папок.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Нужно, чтобы адреса картинок были без пробелов и русских букв: так они одинаково открываются в браузерах, почте и соцсетях.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Включить / выключить</span><span class="spec-tag spec-tag-default">По умолчанию: Отключено</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Регистр имени</div>
+                                <div class="spec-value">
+                                    <p>Что делать с большими и маленькими буквами в имени: оставить как есть, сделать все строчными или ПРОПИСНЫМИ.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Обычно выбирают «строчные»: так не бывает двух разных файлов «Cup.jpg» и «cup.jpg».</p>
+                                    <p class="spec-meta"><span class="spec-tag">Выбор из списка</span><span class="spec-tag spec-tag-default">По умолчанию: Не менять</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Регистр расширения</div>
+                                <div class="spec-value">
+                                    <p>То же для окончания файла (.jpg, .png).</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Выберите «строчные», чтобы все файлы с телефона и фотоаппарата, которые приходят как «.JPG», выглядели одинаково — «.jpg».</p>
+                                    <p class="spec-meta"><span class="spec-tag">Выбор из списка</span><span class="spec-tag spec-tag-default">По умолчанию: Не менять</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Транслитерация</div>
+                                <div class="spec-value">
+                                    <p>Русские буквы и буквы с чёрточками и точками заменяются латинскими: «Фото чашки» станет «foto-chashki».</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Помогает, если ссылки на картинки отправляются в мессенджеры или показываются на сторонних сайтах: русские адреса там часто портятся.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Включить / выключить</span><span class="spec-tag spec-tag-default">По умолчанию: Отключено</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Заменять символы</div>
+                                <div class="spec-value">
+                                    <p>Включает замену символов из следующего поля. Символы, которые вообще нельзя использовать в имени файла, заменяются на подчёркивание всегда.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Включите вместе с транслитерацией, чтобы пробелы и скобки не попадали в адреса картинок.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Включить / выключить</span><span class="spec-tag spec-tag-default">По умолчанию: Отключено</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Какие символы заменять</div>
+                                <div class="spec-value">
+                                    <p>Каждый символ, который вы здесь впишете, будет заменён. Пробел тоже считается символом. Поле нельзя оставить пустым, если замена включена.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Список по умолчанию уже подходит для большинства магазинов: в нём пробел и знаки, из-за которых адрес картинки может «сломаться».</p>
+                                    <p class="spec-meta"><span class="spec-tag">Список символов</span><span class="spec-tag spec-tag-default">По умолчанию: пробел и  ()[]{}&amp;#%+=,;!@$^~</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Чем заменять</div>
+                                <div class="spec-value">
+                                    <p>На что заменять найденные символы: на дефис («чашка-красная»), подчёркивание («чашка_красная») или просто убирать («чашкакрасная»).</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Лучше дефис: поисковые системы воспринимают его как разделитель слов.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Выбор из списка</span><span class="spec-tag spec-tag-default">По умолчанию: Дефис (-)</span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="tab-watermark">
+                        <p class="eyebrow">Знак на фотографиях · 11</p>
+                        <p class="tab-lead">Ватермарк — это ваш логотип или надпись поверх фото. Он ставится только на новые загрузки. Файлы, которые уже лежат в менеджере, не меняются, а уменьшенные копии для сайта магазин создаёт уже из загруженного фото со знаком.</p>
+                        <div class="spec-list">
+                            <div class="spec-row">
+                                <div class="spec-label">Накладывать ватермарк</div>
+                                <div class="spec-value">
+                                    <p>Включает наложение знака на каждое новое загруженное фото. Если файл со знаком не найден, при сохранении настройка не включится и вы увидите предупреждение.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Защищает фото от копирования и показывает, чьи они, когда картинки разлетаются по другим сайтам.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Включить / выключить</span><span class="spec-tag spec-tag-default">По умолчанию: Отключено</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Картинка ватермарка</div>
+                                <div class="spec-value">
+                                    <p>Файл со знаком. Загрузите его в папку каталога через менеджер и впишите имя, например «watermark.png».</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Лучше всего подходит PNG с прозрачным фоном: знак ляжет на фото без белой рамки.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Имя файла</span><span class="spec-tag spec-tag-default">По умолчанию: watermark.png</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Размер</div>
+                                <div class="spec-value">
+                                    <p>Какую часть фото занимает знак, в процентах.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> 20 — знак занимает примерно пятую часть. Для крупного логотипа ставят 30–40, для небольшой подписи — 10–15.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Число от 1 до 100, %</span><span class="spec-tag spec-tag-default">По умолчанию: 20</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Положение</div>
+                                <div class="spec-value">
+                                    <p>Где стоит знак: в углу, по краю или по центру. Положение выбирается кодом из двух букв. Первая — по горизонтали (L слева, C по центру, R справа), вторая — по вертикали (T сверху, M по середине, B снизу).</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> RB — правый нижний угол, самый привычный вариант. CM — по центру, так знак труднее убрать.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Выбор из 9 положений</span><span class="spec-tag spec-tag-default">По умолчанию: RB</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Отступ по горизонтали, px</div>
+                                <div class="spec-value">
+                                    <p>Расстояние от края фото до знака по горизонтали, в пикселях.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Чем больше число, тем дальше знак от края. Ноль — вплотную.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Число от 0</span><span class="spec-tag spec-tag-default">По умолчанию: 20</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Отступ по вертикали, px</div>
+                                <div class="spec-value">
+                                    <p>Расстояние от края фото до знака по вертикали, в пикселях.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Обычно ставят то же значение, что и по горизонтали.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Число от 0</span><span class="spec-tag spec-tag-default">По умолчанию: 20</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Качество JPEG</div>
+                                <div class="spec-value">
+                                    <p>Насколько бережно сохраняется фото после наложения знака. Чем выше число, тем лучше картинка и тем больше размер файла.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> 90–95 — почти не отличается от оригинала. Меньше 80 уже могут быть заметны «квадратики».</p>
+                                    <p class="spec-meta"><span class="spec-tag">Число от 30 до 100</span><span class="spec-tag spec-tag-default">По умолчанию: 95</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Прозрачность, %</div>
+                                <div class="spec-value">
+                                    <p>Насколько заметен знак: чем больше число, тем он ярче. Работает только для знаков без собственной прозрачности; у PNG с прозрачным фоном используется его собственная.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Поставьте 40–60, если знак не должен мешать смотреть на товар.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Число от 0 до 100</span><span class="spec-tag spec-tag-default">По умолчанию: 60</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Минимальный размер фото, px</div>
+                                <div class="spec-value">
+                                    <p>Фото меньше этого размера загружаются без знака.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Чтобы маленькие иконки и миниатюры не превращались в сплошной логотип.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Число от 0</span><span class="spec-tag spec-tag-default">По умолчанию: 200</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Клавиша отключения</div>
+                                <div class="spec-value">
+                                    <p>Если выбрать клавишу, то при перетаскивании файлов в окно менеджера с зажатой клавишей знак в этот раз не будет применено. Кнопка «Загрузить» всегда применяет настройку.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Удобно, когда в большой пачке нужно загрузить пару снимков без знака.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Alt, Ctrl, Meta или Shift</span><span class="spec-tag spec-tag-default">По умолчанию: Не используется</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Клавиша включения</div>
+                                <div class="spec-value">
+                                    <p>Если выбрать клавишу, знак будет применяться только к файлам, которые вы перетащили в окно с зажатой клавишей. Кнопка «Загрузить» в этом случае знак не применяет.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Удобно, если знак нужен лишь на некоторых фото, а остальные вы загружаете как обычно.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Alt, Ctrl, Meta или Shift</span><span class="spec-tag spec-tag-default">По умолчанию: Не используется</span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-panel" id="tab-resize">
+                        <p class="eyebrow">Размер больших фото · 6</p>
+                        <p class="tab-lead">Фото с телефона и фотоаппарата часто весят по несколько мегабайт. Менеджер может сам уменьшать их при загрузке. Работает только для новых загрузок.</p>
+                        <div class="spec-list">
+                            <div class="spec-row">
+                                <div class="spec-label">Уменьшать большие загрузки</div>
+                                <div class="spec-value">
+                                    <p>Включает автоматическое уменьшение фото, которые больше заданного размера.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Экономит место на хостинге и ускоряет загрузку страниц. Нужно указать хотя бы одну сторону: ширину или высоту.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Включить / выключить</span><span class="spec-tag spec-tag-default">По умолчанию: Отключено</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Ширина, px</div>
+                                <div class="spec-value">
+                                    <p>Самая большая ширина, которую можно сохранить. Фото шире будут уменьшены, пропорции сохранятся. Ноль — без ограничения по ширине.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Для каталога обычно хватает 1000–1600 px.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Число от 0</span><span class="spec-tag spec-tag-default">По умолчанию: 1024</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Высота, px</div>
+                                <div class="spec-value">
+                                    <p>Самая большая высота. Ноль — без ограничения по высоте.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Если ограничить только одну сторону, поставьте у другой 0.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Число от 0</span><span class="spec-tag spec-tag-default">По умолчанию: 1024</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Качество JPEG</div>
+                                <div class="spec-value">
+                                    <p>Насколько бережно сохраняется уменьшенное фото. Чем выше число, тем лучше картинка и тем больше файл.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> 85–90 — хороший баланс между качеством и размером.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Число от 30 до 100</span><span class="spec-tag spec-tag-default">По умолчанию: 90</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Клавиша отключения</div>
+                                <div class="spec-value">
+                                    <p>Если выбрать клавишу, то при перетаскивании файлов в окно менеджера с зажатой клавишей уменьшение в этот раз не будет применено. Кнопка «Загрузить» всегда применяет настройку.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Удобно, когда одно конкретное фото нужно оставить в полном размере.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Alt, Ctrl, Meta или Shift</span><span class="spec-tag spec-tag-default">По умолчанию: Не используется</span></p>
+                                </div>
+                            </div>
+                            <div class="spec-row">
+                                <div class="spec-label">Клавиша включения</div>
+                                <div class="spec-value">
+                                    <p>Если выбрать клавишу, уменьшение будет применяться только к файлам, которые вы перетащили в окно с зажатой клавишей. Кнопка «Загрузить» в этом случае уменьшение не применяет.</p>
+                                    <p class="spec-tip"><strong>Когда пригодится.</strong> Удобно, если уменьшать нужно только избранные фото.</p>
+                                    <p class="spec-meta"><span class="spec-tag">Alt, Ctrl, Meta или Shift</span><span class="spec-tag spec-tag-default">По умолчанию: Не используется</span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="install">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Начало работы</p>
+                    <h2>Как <span class="title-highlight">подключить</span></h2>
+                </div>
+                <div class="panel">
+                    <div class="spec-list">
+                        <div class="spec-row">
+                            <div class="spec-label">1. Загрузить</div>
+                            <div class="spec-value">Расширения → Установка расширений → «Загрузить», выберите архив модуля <code>elfinder_oc3-1.7.0+elfinder-2.1.70.ocmod.zip</code>.</div>
+                        </div>
+                        <div class="spec-row">
+                            <div class="spec-label">2. Включить</div>
+                            <div class="spec-value">Расширения → Расширения → Модули → Файловый менеджер на базе elFinder. Нажмите зелёную кнопку «+» — менеджер сразу заработает. Затем откройте настройки (синий карандаш) и один раз нажмите «Сохранить».</div>
+                        </div>
+                        <div class="spec-row">
+                            <div class="spec-label">3. Выдать доступ</div>
+                            <div class="spec-value">Система → Пользователи → Группы пользователей → нужная группа. В списках «Доступ» и «Изменение» отметьте <code>common/filemanager</code>, а в списке «Доступ» ещё <code>extension/elfinder_oc3</code>. Пока доступ не выдан, у группы остаётся обычный менеджер, а без «Изменения» можно только смотреть файлы, но не загружать и не удалять.</div>
+                        </div>
+                        <div class="spec-row">
+                            <div class="spec-label">4. Проверить</div>
+                            <div class="spec-value">Откройте любой товар → вкладка «Изображения» → нажмите на картинку → карандаш. Должно открыться новое окно менеджера.</div>
+                        </div>
+                        <div class="spec-row">
+                            <div class="spec-label">Вернуть как было</div>
+                            <div class="spec-value">В настройках модуля поставьте статус «Отключено» — снова будет стандартный менеджер OpenCart. Полностью убрать: красная кнопка «−» в списке модулей, затем Расширения → Установка расширений → удалить пакет.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <p>Файловый менеджер на базе elFinder · версия 1.7.0</p>
+        </div>
+    </footer>
+    <script src="settings.js"></script>
+</body>
+</html>
