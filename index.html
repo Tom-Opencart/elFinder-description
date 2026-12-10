@@ -22,6 +22,7 @@
             <nav class="site-nav">
                 <a href="#settings">Настройки</a>
                 <a href="#install">Начало работы</a>
+                <a href="#files">Файлы</a>
                 <a class="nav-cta" href="#settings">Все параметры</a>
             </nav>
         </div>
@@ -381,6 +382,38 @@
                         <div class="spec-row">
                             <div class="spec-label">Вернуть как было</div>
                             <div class="spec-value">В настройках модуля поставьте статус «Отключено» — снова будет штатный менеджер изображений OpenCart. Полностью убрать: красная кнопка «−» в списке модулей, затем Расширения → Установка расширений → удалить пакет.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="files">
+            <div class="container">
+                <div class="section-head">
+                    <p class="eyebrow">Файлы и инструменты</p>
+                    <h2>Что можно <span class="title-highlight">загружать</span></h2>
+                </div>
+                <div class="panel">
+                    <div class="spec-list">
+                        <div class="spec-row">
+                            <div class="spec-label">Какие типы принимаются</div>
+                            <div class="spec-value">Менеджер не ведёт свой список: он берёт тот, что задан в магазине. Система → Настройки → вкладка «Сервер» → «Разрешённые MIME-типы файлов». Что там разрешено, то и загружается, остальное отклоняется с сообщением о типе файла.</div>
+                        </div>
+                        <div class="spec-row">
+                            <div class="spec-label">SVG</div>
+                            <div class="spec-value">Загружается, если в списке есть <code>image/svg+xml</code>. Показывается в менеджере и в быстром просмотре. Автоуменьшение и ватермарк на SVG не действуют, а магазин не умеет делать для него уменьшенные копии: если тема просит такую копию, она не создастся.</div>
+                        </div>
+                        <div class="spec-row">
+                            <div class="spec-label">Видео</div>
+                            <div class="spec-value">Загружается тот формат, который разрешён в списке: например <code>video/mp4</code> для MP4 или <code>video/quicktime</code> для MOV. Если MP4 отклоняется, добавьте <code>video/mp4</code> в список. Автоуменьшение и ватермарк видео не затрагивают.</div>
+                        </div>
+                        <div class="spec-row">
+                            <div class="spec-label">Список расширений</div>
+                            <div class="spec-value">Менеджер проверяет только MIME-типы. Поле «Разрешённые расширения файлов» в настройках магазина им не используется.</div>
+                        </div>
+                        <div class="spec-row">
+                            <div class="spec-label">Кнопка «Неиспользуемые»</div>
+                            <div class="spec-value">Стоит на панели над менеджером, правее обычных кнопок, и видна только тем, у кого есть право «Изменение». Находит файлы, на которые нигде нет ссылок, и предлагает их удалить, а при включённой корзине убрать в неё. Картинки, подключённые прямо в файлах шаблона, она определить не может и предупреждает об этом.</div>
                         </div>
                     </div>
                 </div>
